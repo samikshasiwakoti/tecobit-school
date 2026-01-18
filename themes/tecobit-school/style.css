@@ -1,0 +1,14 @@
+/*
+Theme Name: Tecobit School
+Theme URI: http://tecobit-school.local
+Author: Tecobit
+Author URI: http://tecobit.com
+Description: Custom theme for Tecobit School
+Version: 1.0.0
+Text Domain: tecobit-school
+*/
+
+body {
+    background-color: #f0f0f0;
+    color: #333;
+}

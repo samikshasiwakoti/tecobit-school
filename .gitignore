@@ -1,0 +1,27 @@
+# WordPress
+wordpress/wp-config.php
+wordpress/wp-content/uploads/
+wordpress/wp-content/cache/
+wordpress/wp-content/backup-db/
+
+# Environment
+.env
+.env.local
+
+# Backups (except .gitkeep)
+backups/*
+!backups/.gitkeep
+
+# Database
+db_data/
+
+# System
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
